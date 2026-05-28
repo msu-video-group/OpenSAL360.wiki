@@ -15,5 +15,5 @@ This wiki contains the operational and reference documentation for OpenSAL360.
 
 1. Start with [Local Quick Start](Local-Quick-Start).
 2. Continue with [Admin Guide](Admin-Guide) to set up videos and experiments.
-3. Use [Post-Processing](Post-Processing) to export results and generate outputs.
+3. Use [Processing](Processing) to export results and generate outputs.
 4. For deployment, see [Production Deployment](Production-Deployment).
