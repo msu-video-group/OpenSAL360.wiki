@@ -1,25 +1,6 @@
 ## Export Fixations
 
-The primary way to export fixation data is through the HTTP endpoints exposed by the platform:
-
-- `/experiment_data/<experiment_id>/`: completed regular video views for one experiment
-- `/experiment_val_data/<experiment_id>/`: completed validation video views for one experiment
-
-These endpoints return JSON records with fields such as:
-
-- `participation_id`
-- `participation__uuid`
-- `participation__activation_code`
-- `video_id`
-- `video__path`
-- `data_gazes`
-- `data_fps`
-
-This export path is useful when you want to retrieve raw fixation-related data programmatically, for example for custom export pipelines or remote processing.
-
-## Additional Export via Utility Script
-
-If you want a ready-to-use folder-based export, you can also run:
+The primary way to obtain clean, analysis-ready fixation data is through the get_db_data utility script:
 
 ```bash
 docker compose -f docker-compose.debug.yml exec web python utils/get_db_data.py
