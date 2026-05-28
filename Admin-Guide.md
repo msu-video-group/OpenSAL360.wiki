@@ -1,5 +1,3 @@
-# Admin Guide
-
 ## Admin Workflow
 
 The Django admin is the main workspace for researchers. A typical workflow is:
