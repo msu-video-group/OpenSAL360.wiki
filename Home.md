@@ -10,6 +10,7 @@ This wiki contains the operational and reference documentation for OpenSAL360.
 - [Data Models](Data-Models): dataset entities and their relationships
 - [Processing](Processing): export fixations and generate saliency maps
 - [Backup and Restore](Backup-and-Restore): back up and restore the PostgreSQL database
+- [Methodology Supplementary](Methodology Supplementary):
 
 ## Recommended Reading Order
 
