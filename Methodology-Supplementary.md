@@ -1,6 +1,6 @@
 ## Ablation Studies and Comparisons
 
-This section presents ablation studies of system components, including configuration choices and post-processing steps, as well as their impact on overall performance. We also compare our approach against Human-infinite and automatic models.
+This section presents ablation studies of system components, including configuration choices and post-processing steps, as well as their impact on overall performance. We also compare our approach against human-infinite and automatic models.
 
 The full ablation results and metrics are available in the table below:
 
