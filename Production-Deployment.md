@@ -15,6 +15,10 @@ Before deploying publicly, update `docker/.env` with production values. At minim
 - `POSTGRES_PASSWORD`
 - `ALLOWED_HOSTS`
 
+If you use New Relic monitoring in production, also set:
+
+- `NEW_RELIC_LICENSE_KEY`
+
 ## Review Deployment Files
 
 Check these files before going live:
