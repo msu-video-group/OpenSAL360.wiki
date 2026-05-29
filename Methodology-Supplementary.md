@@ -3,6 +3,7 @@
 This section presents ablation studies of system components, including configuration choices and post-processing steps, as well as their impact on overall performance. We also compare our approach against Human-infinite and automatic models.
 
 The full ablation results and metrics are available in the table below:
+
 **Ablation studies and metrics table:** [Ablation results](https://docs.google.com/spreadsheets/d/1jymGW6-eBHeYYuvcyF8X4m8E3iTia3ChH63wG7C8FCM/edit?usp=sharing)
 
 ## Validation Video Selection and Threshold Determination
