@@ -18,7 +18,7 @@ The following figures show aggregated characteristics of users who viewed our vi
 
 |  |  |  |
 |---|---|---|
-| ![Screen size (px)](https://github.com/user-attachments/assets/fdd43f8e-ea69-4953-9ed5-a88501c4e49b) | ![Gender](https://github.com/user-attachments/assets/0386568a67d484bbbcf05835c57e7c7) | ![Age](https://github.com/user-attachments/assets/12f498f8-41b3-4660-854d-6d4103bc3b64) |
+| ![Screen size (px)](https://github.com/user-attachments/assets/fdd43f8e-ea69-4953-9ed5-a88501c4e49b) | ![Gender](https://github.com/user-attachments/assets/fe704182-ce87-4cba-849c-af8a4fa09c86) | ![Age](https://github.com/user-attachments/assets/12f498f8-41b3-4660-854d-6d4103bc3b64) |
 
 |  |  |  |
 |---|---|---|
@@ -27,8 +27,5 @@ The following figures show aggregated characteristics of users who viewed our vi
 |  |  |  |
 |---|---|---|
 | ![Settings](https://github.com/user-attachments/assets/a0818a30-de4d-4e13-989e-d99f8aa6aaec) | ![Stars](https://github.com/user-attachments/assets/b1ebd952-8042-46ed-9351-40ba2be49e5a) |  |
-
-
-<img width="2039" height="1290" alt="Gender" src="https://github.com/user-attachments/assets/fe704182-ce87-4cba-849c-af8a4fa09c86" />
 
 
