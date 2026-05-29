@@ -12,8 +12,6 @@ Based on these distributions, the validation threshold was set at the 5th percen
 
 The following figures show aggregated characteristics of users who viewed our videos, including browser, operating system, screen resolution, and demographic attributes.
 
-### Device and system characteristics
-
 |  |  |  |
 |---|---|---|
 | ![Browser](https://github.com/user-attachments/assets/642ae6fb-d18a-4ca3-8050-4bc8e7bd1b01) | ![OS](https://github.com/user-attachments/assets/e617c336-cdb6-4d4d-a418-4e8af254d1d9) | ![Screen size (cm)](https://github.com/user-attachments/assets/1bfe689d-b697-4bc3-ac42-476729629707) |
@@ -29,3 +27,8 @@ The following figures show aggregated characteristics of users who viewed our vi
 |  |  |  |
 |---|---|---|
 | ![Settings](https://github.com/user-attachments/assets/a0818a30-de4d-4e13-989e-d99f8aa6aaec) | ![Stars](https://github.com/user-attachments/assets/b1ebd952-8042-46ed-9351-40ba2be49e5a) |  |
+
+
+<img width="2039" height="1290" alt="Gender" src="https://github.com/user-attachments/assets/fe704182-ce87-4cba-849c-af8a4fa09c86" />
+
+
