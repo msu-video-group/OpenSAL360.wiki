@@ -47,21 +47,24 @@ pip install -r processing/requirements.txt
 Then run:
 
 ```bash
-python processing/process.py --views_path <path_to_experiment_fixations> --path_metadata <path_to_videos_metadata.json> --path_result <desired_output_path_for_saliency_maps>
+python processing/process.py \
+  --views_path <path_to_experiment_fixations> \
+  --path_metadata <path_to_videos_metadata.json> \
+  --path_result <desired_output_path_for_saliency_maps>
 ```
 
 ## Processing Steps
 
-The processing pipeline:
+The processing pipeline by default:
 
-1. filters users whose fixation frequency is below 3 Hz
-2. unifies fixations to 100 Hz, shifts them forward by 300 ms, and trims the first 1.5 seconds
-3. filters users based on validation video views
-4. generates saliency maps
+1. Filters users whose fixation frequency is below 3 Hz
+2. Unifies fixations to 100 Hz, shifts them forward by 300 ms, and trims the first 1.5 seconds
+3. Filters users based on validation video views
+4. Generates saliency maps
 
 ## Validation Data
 
-- validation videos are located in `web/static/val_video`
-- validation saliency maps are stored in the validation maps resources used by the processing pipeline
+- Validation videos are located in `web/static/val_video`
+- Validation saliency maps are stored in the validation maps resources used by the processing pipeline
 
 For validation videos, frequency filtering, shifting, and trimming are not applied in the same way as for regular experiment videos.
